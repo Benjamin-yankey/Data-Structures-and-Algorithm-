@@ -1,0 +1,17 @@
+Here’s a clean, clear, and well-structured rewrite of the question:
+
+---
+
+### Maximum Subarray Sum — Kadane’s Algorithm**
+
+Problem Statement:**
+You are given an array of integers `nums`. Your task is to find the **maximum possible sum of any contiguous subarray** within the array and return that sum.
+
+Requirements:**
+
+| Constraint             | Value                           |
+| ---------------------- | ------------------------------- |
+| Input Type         | `int[]`                         |
+| Time Complexity    | O(n)                       |
+| Subarray Condition | Elements must be contiguous |
+
